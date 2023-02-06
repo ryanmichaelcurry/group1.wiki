@@ -1,7 +1,7 @@
 # **User Story 1**
-As a programmer, I need to be able to access data from the database so that seller information, product information, and user cart information can be accessed. 
+As a _programmer_, I need to be able to access data from the database so that seller information, product information, and user cart information can be accessed. 
 ## **Acceptance Criteria**
-_Scenario 1:_
+Scenario 1:
 Given that the database and backend calls to the database are set up correctly, in front/back end development, I should be able to access these calls and then manipulate the data for the user.
 
 ### **User Story 2**
