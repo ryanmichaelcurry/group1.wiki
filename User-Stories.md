@@ -6,21 +6,21 @@ _Scenario 1:_
 Given that the database and backend calls to the database are set up correctly, in front/back end development, I should be able to access these calls and then manipulate the data for the user.
 
 # **User Story 2**
-**Admin User Story**
+### **Admin User Story**
 As an _admin_, I would like to see the purchase history of users and the seller history of vendors.
 ### **Acceptance Criteria**
 _Scenario 1:_
 Given the website recognizes an admin status upon login, a hub that displays user/seller history will become visible to the client.
 
 # **User Story 3**
-**Buyer User Story**
+### **Buyer User Story**
 As a _buyer_, I would like to login, find products I would like, and logout.
 ### **Acceptance Criteria**
 _Scenario 1:_
 Given the website allows access to searching and products to users of all login statuses, the site will have a search bar available to the user. The user should then be able to intuitively find their desired products using keywords. B
 
 # **User Story 4**
-**Seller User Story**
+### **Seller User Story**
 As a _seller_, I would like to be able to view my products and any relevant sales data. In addition, I would like to be able to add/remove products and receive payments.
 ### **Acceptance Criteria**
 _Scenario 1:_
