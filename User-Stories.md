@@ -17,7 +17,7 @@ _Scenario 1:_
 Given the website has a search bar, the user should be able to intuitively find their desired products using keywords.
 
 # **User Story 4**
-As an _seller_, I would like to view my products and any relevant sales data.
+As a _seller_, I would like to view my products and any relevant sales data.
 ### **Acceptance Criteria**
 _Scenario 1:_
 Given the website recognizes seller status upon login, a hub that displays sales data for their products will become available to navigate to.
