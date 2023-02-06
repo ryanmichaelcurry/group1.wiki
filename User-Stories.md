@@ -1,5 +1,5 @@
 # **User Story 1**
-**Developer User Story**
+### **Developer User Story**
 As a _programmer_, I need to be able to access data from the database so that user information, access level, and cart information can be accessed. 
 ### **Acceptance Criteria**
 _Scenario 1:_
