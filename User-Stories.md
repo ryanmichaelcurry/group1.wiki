@@ -11,13 +11,13 @@ _Scenario 1:_
 Given the website recognizes an admin status upon login, a hub that displays user/seller history will become visible to the client.
 
 # **User Story 3**
-As a _buyer_, I would like to easily find the items I am trying to buy.
+As a _buyer_, I would like to login, find products I would like, and logout.
 ### **Acceptance Criteria**
 _Scenario 1:_
-Given the website has a search bar, the user should be able to intuitively find their desired products using keywords.
+Given the website allows access to searching and products to users of all login statuses, the site will have a search bar available to the user. The user should then be able to intuitively find their desired products using keywords. B
 
 # **User Story 4**
-As a _seller_, I would like to view my products and any relevant sales data.
+As a _seller_, I would like to be able to view my products and any relevant sales data. In addition, I would like to be able to add/remove products and receive payments.
 ### **Acceptance Criteria**
 _Scenario 1:_
-Given the website recognizes seller status upon login, a hub that displays sales data for their products will become available to navigate to.
+Given the website recognizes seller status upon login, a hub specifically for sellers will become available to navigate to. It will display sales data for their products, allow them to add and remove products, and allow them to transfer sales from their LegalPaperWeights account to their bank account. This will require communication between the front end and the database storing this information.
