@@ -7,4 +7,4 @@ Divided The SRS template amongst the group members section 1 - Ryan, Section 2 W
 Created issues, worked on sections 3 & 4 of SRS, created user stories, updated ReadMe file.
 
 ### Scrum Meeting #3 - 2/13/23
-
+Talked over sprint 2, issues put into GitHub, discussed strategy for diagram creation.
