@@ -8,3 +8,6 @@ Created issues, worked on sections 3 & 4 of SRS, created user stories, updated R
 
 ### Scrum Meeting #3 - 2/13/23
 Talked over sprint 2, issues put into GitHub, discussed strategy for diagram creation.
+
+### Scrum Meeting #4 - 2/20/23
+Worked on User Diagram, went into more depth about how the diagrams would work to insure consistency. 
