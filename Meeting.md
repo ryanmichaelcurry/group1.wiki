@@ -11,3 +11,5 @@ Talked over sprint 2, issues put into GitHub, discussed strategy for diagram cre
 
 ### Scrum Meeting #4 - 2/20/23
 Worked on User Diagram, went into more depth about how the diagrams would work to insure consistency. Also included the Class Diagram on the Miro board.
+
+### Scrum Meeting #5 - 2/23/23 
