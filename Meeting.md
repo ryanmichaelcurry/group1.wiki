@@ -14,3 +14,6 @@ Worked on User Diagram, went into more depth about how the diagrams would work t
 
 ### Scrum Meeting #5 - 2/23/23 
 Worked on use cases, UML Activity Diagrams, UML Sequence Diagrams.
+
+### Scrum Meeting #6 - 2/27/23
+Finished all of the requirements in Sprint 2. Attempting to close all open issues under sprint 2.
