@@ -17,3 +17,6 @@ Worked on use cases, UML Activity Diagrams, UML Sequence Diagrams.
 
 ### Scrum Meeting #6 - 2/27/23
 Finished all of the requirements in Sprint 2. Attempting to close all open issues under sprint 2.
+
+### Scrum Meeting #7 - 3/6/23
+Reviewed and worked on Architecture Components and Class-based components
