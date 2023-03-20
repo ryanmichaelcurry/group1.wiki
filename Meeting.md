@@ -20,3 +20,6 @@ Finished all of the requirements in Sprint 2. Attempting to close all open issue
 
 ### Scrum Meeting #7 - 3/6/23
 Reviewed and worked on Architecture Components and Class-based components
+
+### Scrum Meeting #8 - 3/20/23
+Finished up Sprint 2 and planned for Sprint 3.
