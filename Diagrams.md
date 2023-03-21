@@ -1,4 +1,5 @@
 # Use Case Diagrams
+For a better view: https://miro.com/app/board/uXjVPlM9LwY=/?share_link_id=692601712354
 
 ![UseCaseDiagrams](https://user-images.githubusercontent.com/58557933/226498423-cc96b467-92c1-4ff2-9e39-cb1258509b41.png)
 
