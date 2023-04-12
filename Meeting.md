@@ -15,7 +15,7 @@ Worked on User Diagram, went into more depth about how the diagrams would work t
 ### Scrum Meeting #5 - 2/23/23 
 Worked on use cases, UML Activity Diagrams, UML Sequence Diagrams.
 
-### Scrum Meeting #6 - 2/27/23
+### Scrum Meeting #6 - 2/27/23 
 Finished all of the requirements in Sprint 2. Attempting to close all open issues under sprint 2.
 
 ### Scrum Meeting #7 - 3/6/23
@@ -23,3 +23,6 @@ Reviewed and worked on Architecture Components and Class-based components
 
 ### Scrum Meeting #8 - 3/20/23
 Finished up Sprint 2 and planned for Sprint 3.
+
+### Scrum Meeting #9 - 4/12/23
+Started final polishing for the first version of the website.
